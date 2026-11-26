@@ -1,0 +1,41 @@
+/*le fichier style.css est un fichier css. Il sert à designer (embelir) notre page html*/
+
+h1{
+    color:#2e7d32;
+    font-size: 2.5rem;
+}
+/*h1 est notre selecteur que nous voulons embelir en lui donnant une couleur et la taille de police*/
+
+body{
+    background-color: #fffaf0;
+    color: #1f2a1f;
+    font-family: system-ui,apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+}
+/* body prend un fond crème, texte vert foncé et une police non empattement*/
+
+
+header{
+    text-align: center;
+}
+/*header centré*/
+
+
+h2{
+    color: #6d4c41;
+    font-family: Georgia, "Times New Roman", serif;
+}
+/*h2 texte brun <<terre>> et une police avec empattement*/
+
+
+a{
+    color: #1b5e20;
+    font-weight: bold;
+}
+/*a vert foncé en gras*/
+
+
+footer{
+    text-align: center;
+    font: size 9rem;
+}
+/*footer centré et plus p'tit de taille*/
