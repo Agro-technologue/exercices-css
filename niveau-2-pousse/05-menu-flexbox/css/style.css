@@ -59,37 +59,62 @@ footer {
   padding: 0.75rem 1.5rem;
   background-color: var(--blanc);
   border-bottom: 4px solid var(--vert);
-  /* TODO 5 : le logo à gauche, le menu à droite, centrés verticalement */
-
-  /* TODO 8 : autoriser le passage à la ligne + un espace entre le logo et le menu */
+  display: flex;                  /* Place le logo et le menu sur la même ligne */
+  justify-content: space-between; /* Pousse le 1er élément à gauche et le 2e à droite */
+  flex-wrap: wrap;                /* Autoriser le passage à la ligne */
+  gap: 16px 32px;                 /* 16px d'espace vertical (si retour à la ligne), 32px minimum à l'horizontale */
+  padding: 15px 30px;
 
 }
 
 /* TODO 4 : l'image et le nom du site côte à côte, centrés verticalement, espacés */
 .logo {
-  font-size: 1.25rem;
+  font-size: 2rem;
   font-weight: bold;
   color: var(--vert-fonce);
   text-decoration: none;
+  
+  display: flex;          /* Place l'image et le texte côte à côte */
+  align-items: center;    /* Centre les deux éléments verticalement sur la même ligne */
+  gap: 10px;              /* Espace entre l'image et le nom du site */
+  text-decoration: none;  /* Retire le soulignement si c'est un lien */
 }
 
 /* ===== MENU ===== */
 .menu {
-  /* TODO 1 : retirer les puces, la marge et le retrait de la liste */
-
-  /* TODO 2 : placer les éléments de la liste côte à côte, avec un espace entre eux */
-
-  /* TODO 8 : autoriser le passage à la ligne */
+ list-style-type: none;     /* Retire les puces */
+  margin: 0;            /* Retire les marges extérieures */
+  padding: 0;            /* Retire le retrait à gauche */
+ display: flex;      /* Place les <li> côte à côte sur une ligne */
+  gap: 20px; 
+  flex-wrap: wrap;        /* Autorise le passage à la ligne lorsque l'espace est restrint */
 
 }
 
 /* TODO 3 : des liens qui ressemblent à des boutons */
 .menu a {
-
+display: inline-block;      /* Permet de gérer les dimensions et marges internes */
+  padding: 2px 4px;         /* Taille du bouton (haut/bas gauche/droite) */
+  background-color:var(--vert-fonce);  /* Couleur de fond du bouton */
+  color: #f4f0f0;             /* Couleur du texte */
+  text-decoration: none;      /* Retire le soulignement du lien */
+  border-radius: 4px;         /* Arrondit les angles */
+  font-family: sans-serif;
+  transition: background-color 0s; /* Animation fluide au survol */
 }
 
-/* TODO 6 : survol à la souris (:hover) et focus au clavier (:focus-visible) */
+/* Changement de couleur au survol de la souris  et focus au clavier*/
+.menu a:hover, .menu a:focus-visible {      
+  background-color: #170202;      
+}
 
 
-/* TODO 7 : mettre en valeur le lien de la page en cours (sélecteur d'attribut) */
+
+/*Mettre en valeur le lien de la page en cours (sélecteur d'attribut) */
+.menu a[aria-current="page"] {
+  background-color: #e26f0a; /* Couleur plus sombre et marquée */
+  font-weight: bold;         /* Texte en gras */
+  box-shadow: inset 0 -3px 0 #8800ff; /* Ligne d'accentuation en bas du bouton */
+  cursor: default;           /* Indique visuellement qu'on est déjà sur la page */
+}
 

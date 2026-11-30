@@ -10,6 +10,56 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
 }
 
+h2{
+  color: #2e7d32;
+}
+
+h1, h2{
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.saison{
+  border-left: 6px solid #2e7d32;
+padding: 0.5rem 1rem;
+margin-bottom: 1rem;
+
+}
+
+.pluies{
+  background-color: #e3f2fd;
+}
+
+.seche{
+  background-color: #fff3e0;
+}
+
+.facile{
+  color: #1b5e20;
+}
+
+.difficile{
+  color: #b71c1c;
+  font-weight: bold
+}
+
+#conseil{
+  background-color: #fff8e1;
+  color:#6d4c41;
+  border: 3px dashed #f9a825;
+  padding: 0.5rem 1rem;
+}
+
+#conseil h2{
+  color:#6d4c41;
+}
+
+.nouveau{
+  font-style:italic;
+}
+
+.seche h2{
+  color:cadetblue
+}
 /* TODO 4 : sélecteur de BALISE — tous les <h2> en vert #2e7d32 */
 
 

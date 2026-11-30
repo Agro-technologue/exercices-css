@@ -39,3 +39,9 @@ footer{
     font: size 9rem;
 }
 /*footer centré et plus p'tit de taille*/
+
+li{
+    line-height: 1.6;
+}
+
+/*line-height permet de manipuler les interlines*/

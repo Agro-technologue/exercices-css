@@ -109,15 +109,15 @@ Quand deux règles se contredisent, on compare leur **force**, de la plus forte 
 
 ## Critères de réussite
 
-- [ ] Les deux `<section>` ont deux classes chacune, et chaque `<li>` a la classe `facile` ou `difficile`.
-- [ ] L'encadré a l'`id="conseil"`, et cet `id` n'est utilisé qu'une fois.
-- [ ] Ma feuille contient au moins un sélecteur de chaque sorte : balise, classe, identifiant, descendant, regroupement.
-- [ ] Les deux saisons ont un fond différent et une barre verte à gauche ; les légumes difficiles sont en rouge et en gras.
-- [ ] Le titre de l'encadré est brun, les autres `<h2>` sont verts.
-- [ ] Je sais expliquer pourquoi le paragraphe de l'encadré est brun sans avoir de bordure.
-- [ ] J'ai rempli le tableau du quiz **avant** d'ouvrir la page, et je sais expliquer chacun des 6 résultats.
-- [ ] Je n'ai utilisé aucun `!important` dans `style.css`.
-- [ ] Le validateur CSS du W3C n'affiche aucune erreur.
+- [x] Les deux `<section>` ont deux classes chacune, et chaque `<li>` a la classe `facile` ou `difficile`.
+- [x] L'encadré a l'`id="conseil"`, et cet `id` n'est utilisé qu'une fois.
+- [x] Ma feuille contient au moins un sélecteur de chaque sorte : balise, classe, identifiant, descendant, regroupement.
+- [x] Les deux saisons ont un fond différent et une barre verte à gauche ; les légumes difficiles sont en rouge et en gras.
+- [x] Le titre de l'encadré est brun, les autres `<h2>` sont verts.
+- [x] Je sais expliquer pourquoi le paragraphe de l'encadré est brun sans avoir de bordure.
+- [x] J'ai rempli le tableau du quiz **avant** d'ouvrir la page, et je sais expliquer chacun des 6 résultats.
+- [x] Je n'ai utilisé aucun `!important` dans `style.css`.
+- [x] Le validateur CSS du W3C n'affiche aucune erreur.
 
 ## Indices
 
